@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My APLUSアプリを開く</title>
+<script>
+function openMyAPLUS() {
+    window.location.href = "myaplus://";
+    setTimeout(function() {
+        window.location.href = "https://faq.aplus.co.jp/faq_detail.html?id=10009678";
+    }, 2000);
+}
+</script>
+</head>
+<body style="text-align:center; margin-top:50px; font-family:sans-serif;">
+<h1>My APLUSアプリを開く</h1>
+<button onclick="openMyAPLUS()" style="font-size:20px; padding:15px 30px; background-color:#FF0000; color:#fff; border:none; border-radius:5px; cursor:pointer;">
+    Tapして開く
+</button>
+<p>スマホでこのボタンをタップするとMy APLUSアプリが開きます。<br>アプリが無い場合は公式サイトに飛びます。</p>
+</body>
+</html>
